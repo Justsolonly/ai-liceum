@@ -21,3 +21,6 @@
 - [OpenAI Python SDK](https://github.com/openai/openai-python) — работа с LLM
 - **BeautifulSoup4 / Requests** — парсинг данных о лицее
 - **python-dotenv** — конфигурация через `.env`
+
+# ⚡ВАЖНО
+В файлах не хватает изображений director.jpg, liceum.jpg, kab.jpg, stol.jpg, bus.jpg. Также стоит заполнить файл .env
